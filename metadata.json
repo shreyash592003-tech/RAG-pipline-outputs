@@ -1,0 +1,6 @@
+{
+  "name": "RAG Source Verification Protocol",
+  "description": "A step-by-step verification protocol, interactive decision tree, and analyst audit workbench for validating RAG model outputs against retrieved source passages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
